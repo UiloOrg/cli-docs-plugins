@@ -1,0 +1,63 @@
+{
+  "name": "@uilo/cli-docs-plugins",
+  "version": "0.1.0",
+  "description": "Uilo 文档生成器官方插件：changelog、reports、playground",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/UiloOrg/cli-docs-plugins.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.mts",
+      "import": "./src/index.mjs"
+    },
+    "./changelog": {
+      "types": "./src/changelog.d.mts",
+      "import": "./src/changelog.mjs"
+    },
+    "./reports": {
+      "types": "./src/reports.d.mts",
+      "import": "./src/reports.mjs"
+    },
+    "./playground": {
+      "types": "./src/playground.d.mts",
+      "import": "./src/playground.mjs"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:rules": "uilo-rules check",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "ci": "uilo-ci",
+    "prepare": "simple-git-hooks"
+  },
+  "peerDependencies": {
+    "@uilo/cli-docs": "^0.5.1"
+  },
+  "devDependencies": {
+    "@uilo/cli-ci": "^0.1.0",
+    "@uilo/cli-rules": "^0.4.0",
+    "@uilo/config": "^0.2.21",
+    "eslint": "^9.17.0",
+    "lint-staged": "^15.2.11",
+    "prettier": "^3.4.2",
+    "simple-git-hooks": "^2.11.1"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm exec lint-staged"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "prettier": "@uilo/config/prettier",
+  "publishConfig": {
+    "access": "restricted"
+  }
+}
