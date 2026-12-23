@@ -43,7 +43,7 @@ export default defineUiloConfig({
 
 - Plugins only consume `SiteContext.entries` and explicit options and never scan sources themselves.
 - Plugins produce content through `writePage` / `emitFile`; the core writes and validates once.
-- A failing plugin leaves no partial output; [`uilo-docs check`](https://uiloorg.github.io/cli/packages/cli-docs#check) runs plugin `validate` hooks.
+- A failing plugin leaves no partial output; [`uilo-docs check`](https://uiloorg.github.io/cli/cli/cli-docs#check) runs plugin `validate` hooks.
 
 ## API
 
