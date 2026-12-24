@@ -31,7 +31,7 @@ const createContext = (root, entries = []) => {
 };
 
 test('changelog plugin writes localized pages and sidebar', async (t) => {
-  const root = await mkdtemp(join(tmpdir(), 'uilo-docs-plugin-'));
+  const root = await mkdtemp(join(tmpdir(), 'uilo-press-plugin-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   const dir = join(root, 'packages', 'demo');
   await mkdir(dir, { recursive: true });
@@ -50,7 +50,7 @@ test('changelog plugin writes localized pages and sidebar', async (t) => {
 });
 
 test('playground plugin emits meta from parsed component props', async (t) => {
-  const root = await mkdtemp(join(tmpdir(), 'uilo-docs-plugin-'));
+  const root = await mkdtemp(join(tmpdir(), 'uilo-press-plugin-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   const ctx = createContext(root, [
     {
@@ -73,7 +73,7 @@ test('playground plugin emits meta from parsed component props', async (t) => {
 });
 
 test('reports plugin renders a coverage table from report data', async (t) => {
-  const root = await mkdtemp(join(tmpdir(), 'uilo-docs-plugin-'));
+  const root = await mkdtemp(join(tmpdir(), 'uilo-press-plugin-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   const dataDir = join(root, 'docs', 'public', 'reports', 'data');
   await mkdir(dataDir, { recursive: true });

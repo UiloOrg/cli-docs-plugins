@@ -1,4 +1,4 @@
-Official plugins for `@uilo/cli-docs`: changelog, test reports and playground metadata. Sites import the plugin functions in `uilo.config.ts` and install only what they use.
+Official plugins for `@uilo/cli-press`: changelog, test reports and playground metadata. Sites import the plugin functions in `uilo.config.ts` and install only what they use.
 
 ## Plugins
 
@@ -26,4 +26,4 @@ export default defineUiloConfig({
 
 - Plugins only consume `SiteContext.entries` and explicit options and never scan sources themselves.
 - Plugins produce content through `writePage` / `emitFile`; the core writes and validates once.
-- A failing plugin leaves no partial output; [`uilo-docs check`](/cli/cli-docs#check) runs plugin `validate` hooks.
+- A failing plugin leaves no partial output; [`uilo-press check`](/cli/cli-press#check) runs plugin `validate` hooks.

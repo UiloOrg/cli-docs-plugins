@@ -4,7 +4,7 @@
 
 ## 差异
 
-- 定位：`@uilo/cli-docs` 官方插件集合，提供 changelog、reports、playground 元数据生成。
+- 定位：`@uilo/cli-press` 官方插件集合，提供 changelog、reports、playground 元数据生成。
 - 命令：`pnpm install`、`pnpm test`、`pnpm lint`、`pnpm format:check`、`pnpm test:rules`、`pnpm ci`
 
 ## 强制红线

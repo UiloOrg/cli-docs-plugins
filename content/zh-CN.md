@@ -1,4 +1,4 @@
-`@uilo/cli-docs` 的官方插件集合，提供 changelog、测试报告与演练场元数据生成；站点在 `uilo.config.ts` 直接 import 插件函数并按需安装。
+`@uilo/cli-press` 的官方插件集合，提供 changelog、测试报告与演练场元数据生成；站点在 `uilo.config.ts` 直接 import 插件函数并按需安装。
 
 ## 插件
 
@@ -26,4 +26,4 @@ export default defineUiloConfig({
 
 - 插件只消费 `SiteContext.entries` 与显式 options，禁止自行扫描 sources。
 - 插件通过 `writePage` / `emitFile` 产出内容，核心统一写盘与校验。
-- 插件失败不写半成品；[`uilo-docs check`](/zh-CN/cli/cli-docs#check) 会执行插件的 `validate` 钩子。
+- 插件失败不写半成品；[`uilo-press check`](/zh-CN/cli/cli-press#check) 会执行插件的 `validate` 钩子。

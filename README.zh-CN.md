@@ -43,7 +43,7 @@ export default defineUiloConfig({
 
 - 插件只消费 `SiteContext.entries` 与显式 options，禁止自行扫描 sources。
 - 插件通过 `writePage` / `emitFile` 产出内容，核心统一写盘与校验。
-- 插件失败不写半成品；[`uilo-docs check`](https://uiloorg.github.io/cli/zh-CN/cli/cli-docs#check) 会执行插件的 `validate` 钩子。
+- 插件失败不写半成品；[`uilo-press check`](https://uiloorg.github.io/cli/zh-CN/cli/cli-press#check) 会执行插件的 `validate` 钩子。
 
 ## API
 
