@@ -21,7 +21,6 @@ export default defineUiloConfig({
       siteId: 'cli',
       sitePath: 'packages/cli-docs-plugins',
       category: { 'zh-CN': '文档工具链', 'en-US': 'Docs Toolchain' },
-      since: '0.1.0',
     },
   },
 });

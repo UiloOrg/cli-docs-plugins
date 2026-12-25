@@ -7,7 +7,6 @@
 **何时使用**：文档站需要自动生成变更日志、报告页或组件演练场元数据时使用。
 
 - 分类：文档工具链
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/cli-docs-plugins](https://github.com/UiloOrg/cli-docs-plugins)
 - 文档：[uiloorg.github.io/cli/zh-CN/packages/cli-docs-plugins](https://uiloorg.github.io/cli/zh-CN/packages/cli-docs-plugins)
 

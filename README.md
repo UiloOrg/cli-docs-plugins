@@ -4,10 +4,9 @@ English | [简体中文](https://github.com/UiloOrg/cli-docs-plugins/blob/main/R
 
 Official docs-site plugins for changelogs, test reports and playground metadata.
 
-**When to use**：Use when a docs site needs generated changelogs, report pages or component playground metadata.
+**When to use**: Use when a docs site needs generated changelogs, report pages or component playground metadata.
 
 - Category: Docs Toolchain
-- Since: 0.1.0
 - Repository: [UiloOrg/cli-docs-plugins](https://github.com/UiloOrg/cli-docs-plugins)
 - Documentation: [uiloorg.github.io/cli/packages/cli-docs-plugins](https://uiloorg.github.io/cli/packages/cli-docs-plugins)
 
@@ -63,7 +62,7 @@ changelog(options?: ChangelogOptions): {
 | ---------- | ------------------ | ------- | ----------- |
 | `options?` | `ChangelogOptions` | —       | —           |
 
-**Returns**：`{
+**Returns**: `{
   name: 'changelog';
   order: number;
   render(ctx: DocsPluginContext): Promise<void>;
@@ -83,7 +82,7 @@ reports(options?: ReportsOptions): {
 | ---------- | ---------------- | ------- | ----------- |
 | `options?` | `ReportsOptions` | —       | —           |
 
-**Returns**：`{
+**Returns**: `{
   name: 'reports';
   order: number;
   render(ctx: DocsPluginContext): Promise<void>;
@@ -103,7 +102,7 @@ playground(options?: PlaygroundOptions): {
 | ---------- | ------------------- | ------- | ----------- |
 | `options?` | `PlaygroundOptions` | —       | —           |
 
-**Returns**：`{
+**Returns**: `{
   name: 'playground';
   order: number;
   render(ctx: DocsPluginContext): Promise<void>;
